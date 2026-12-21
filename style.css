@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  background: #edf3f2;
+  color: #18322e;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 640px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+header, section {
+  background: white;
+  margin-bottom: 16px;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+header {
+  background: #18574d;
+  color: white;
+}
+
+h1, h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+p, ul {
+  margin-bottom: 0;
+}
+
+label {
+  display: block;
+  margin-top: 8px;
+}
